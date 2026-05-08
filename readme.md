@@ -1,5 +1,5 @@
 # Teclado split 44 teclas
-![foto do teclado](/img/keyboard.jpg)
+![foto do teclado](/img/keyboard.jpeg)
 
 Este projeto é um hand-wired teclado split desenvolvido utilizando um modulo rp2040, switches redragon low profile e o firmware kmk em micropython.
 
